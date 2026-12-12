@@ -1,5 +1,9 @@
 # Machine learning recovers the Watanabe-Strogatz reduction and its M\"obius group structure from oscillator data
 
+> **Note:** This repository is a personal mirror of the official repository maintained by the **Complex Systems Lab**. The code implementation was developed by me as a part of my doctoral research at the lab. The official repository is available at:
+>
+> https://github.com/complex-systems-lab/Codes_Autoencoders_Mobius
+
 This code supplements the research article **"Machine learning recovers the Watanabe-Strogatz reduction and its M\"obius group structure from oscillator data"** (Link to be inserted later).
  
 ## Overview
